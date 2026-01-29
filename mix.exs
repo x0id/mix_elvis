@@ -19,8 +19,8 @@ defmodule MixElvis.MixProject do
 
   defp deps do
     [
-      {:elvis_core, "~> 2.0.0", hex: :elvis_core},
-      {:ex_doc, ">= 0.0.0", only: [:dev], runtime: false}
+      {:elvis_core, "~> 3.2.5", hex: :elvis_core},
+      {:ex_doc, ">= 0.40.0", only: [:dev], runtime: false}
     ]
   end
 
